@@ -1,0 +1,21 @@
+{
+  "source_year": 1990,
+  "source_train_ids": [
+    39,
+    36,
+    33,
+    38,
+    43,
+    37,
+    42,
+    32,
+    44,
+    35
+  ],
+  "percentile_low": 1.0,
+  "percentile_high": 99.0,
+  "low": 8.0,
+  "high": 247.0,
+  "sampled_pixel_count": 1968749,
+  "target_statistics_used": false
+}

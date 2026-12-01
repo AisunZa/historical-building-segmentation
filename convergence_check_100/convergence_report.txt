@@ -1,0 +1,35 @@
+============================================================================================
+FINAL 100-EPOCH SOURCE-VALIDATION CONVERGENCE CHECK
+============================================================================================
+
+Decision uses SOURCE-validation EMA Combined history only. Target-year performance is not used.
+Previous window: epochs 81-90
+Late window: epochs 91-100
+Material improvement threshold: > 0.0025
+
+RUN-LEVEL DIAGNOSTICS
+--------------------------------------------------------------------------------------------
+source=1961, seed=42: best81-90=0.774265 (ep81), best91-100=0.774891 (ep100), delta=+0.000625, late_slope=+0.000061/epoch, global_best_ep=77, materially_improving=False
+source=1961, seed=123: best81-90=0.775012 (ep89), best91-100=0.772482 (ep100), delta=-0.002530, late_slope=+0.000380/epoch, global_best_ep=89, materially_improving=False
+source=1961, seed=2026: best81-90=0.757241 (ep90), best91-100=0.760945 (ep100), delta=+0.003704, late_slope=+0.000544/epoch, global_best_ep=100, materially_improving=True
+source=1978, seed=42: best81-90=0.820640 (ep82), best91-100=0.814120 (ep91), delta=-0.006520, late_slope=-0.000193/epoch, global_best_ep=63, materially_improving=False
+source=1978, seed=123: best81-90=0.824886 (ep83), best91-100=0.823762 (ep91), delta=-0.001123, late_slope=-0.000097/epoch, global_best_ep=57, materially_improving=False
+source=1978, seed=2026: best81-90=0.817268 (ep81), best91-100=0.813793 (ep92), delta=-0.003475, late_slope=-0.000102/epoch, global_best_ep=69, materially_improving=False
+source=1990, seed=42: best81-90=0.850047 (ep87), best91-100=0.851334 (ep96), delta=+0.001286, late_slope=+0.000159/epoch, global_best_ep=96, materially_improving=False
+source=1990, seed=123: best81-90=0.858991 (ep89), best91-100=0.859994 (ep99), delta=+0.001004, late_slope=+0.000185/epoch, global_best_ep=99, materially_improving=False
+source=1990, seed=2026: best81-90=0.838196 (ep81), best91-100=0.833215 (ep91), delta=-0.004981, late_slope=+0.000016/epoch, global_best_ep=76, materially_improving=False
+
+SOURCE-LEVEL SUMMARY
+--------------------------------------------------------------------------------------------
+1961: 1/3 runs materially improving; mean late-vs-prev delta=+0.000600; max delta=+0.003704; latest global-best epoch=100
+1978: 0/3 runs materially improving; mean late-vs-prev delta=-0.003706; max delta=-0.001123; latest global-best epoch=69
+1990: 0/3 runs materially improving; mean late-vs-prev delta=-0.000897; max delta=+0.001286; latest global-best epoch=99
+
+OVERALL
+--------------------------------------------------------------------------------------------
+Best checkpoint in epochs 96-100: 3/9
+Materially still improving: 1/9
+Decision: STOP_AT_100
+Only 1/9 runs show material late source-validation improvement. Treat 100 epochs as adequate and freeze the models for the independent common-area test.
+
+Scientific note: this diagnostic should determine the epoch budget before the independent common-area test is examined.

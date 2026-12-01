@@ -1,0 +1,11 @@
+# Direct dependency inventory; versions not yet validated against original environment.
+numpy
+pandas
+opencv-python
+geopandas
+rasterio
+scipy
+torch
+torchvision
+segmentation-models-pytorch
+tqdm

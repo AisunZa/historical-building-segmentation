@@ -1,0 +1,21 @@
+{
+  "source_year": 1961,
+  "source_train_ids": [
+    7,
+    4,
+    1,
+    19,
+    6,
+    3,
+    5,
+    20,
+    2,
+    14
+  ],
+  "percentile_low": 1.0,
+  "percentile_high": 99.0,
+  "low": 15.0,
+  "high": 216.0,
+  "sampled_pixel_count": 2000000,
+  "target_statistics_used": false
+}

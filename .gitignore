@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.tif
+*.tiff
+*.shp
+*.dbf
+*.shx
+.env
+.venv/

@@ -1,0 +1,53 @@
+{
+  "experiment_id": "CE1990_V6_FINAL100_SEED123_BAL10_EXCL41",
+  "label": "V6 final-100 balanced-10 source 1990, training seed 123, corrected years, mask41 excluded",
+  "architecture": "Selected V6: U-Net++/ResNet50 + FrozenBN + GN + EMA + boundary-aware loss",
+  "source_year": 1990,
+  "evaluation_years": [
+    1961,
+    1978,
+    1990
+  ],
+  "year_mapping_version": "corrected_by_dataset_author_2026_09_12",
+  "old_split_year_column_used": false,
+  "fixed_split_mask_ids_preserved": true,
+  "excluded_masks": [
+    41
+  ],
+  "exclusion_reason": "dataset-quality exclusion specified by dataset author",
+  "balanced_source_control": true,
+  "balanced_source_train_count": 10,
+  "balanced_subset_seed": 42,
+  "training_ids": [
+    39,
+    36,
+    33,
+    38,
+    43,
+    37,
+    42,
+    32,
+    44,
+    35
+  ],
+  "source_validation_ids": [
+    34,
+    40
+  ],
+  "final_evaluation_ids": [
+    18,
+    11,
+    17,
+    22,
+    31,
+    23,
+    34,
+    40
+  ],
+  "checkpoint_selection": "source-year validation only",
+  "target_years_seen_during_training": false,
+  "target_years_used_for_checkpoint_selection": false,
+  "normalization": "frozen from source-training imagery only",
+  "epoch_budget": 100,
+  "threshold": 0.5
+}
