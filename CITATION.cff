@@ -1,0 +1,23 @@
+
+cff-version: 1.2.0
+message: "If you use this research software, please cite it using the metadata below."
+title: "Cross-Temporal Generalization of Boundary-Aware Deep Learning for Building Footprint Extraction from Historical Aerial Imagery"
+type: software
+authors:
+  - family-names: "Zarghami"
+    given-names: "Aisun"
+    affiliation: "University of Tehran"
+version: "1.0.0"
+repository-code: "https://github.com/AisunZa/historical-building-segmentation"
+abstract: "A boundary-aware deep learning framework for building footprint extraction from historical grayscale aerial imagery acquired in 1961, 1978 and 1990 in Casa Grande, Arizona. The research investigates cross-temporal model performance using nine multi-seed training runs, architecture comparisons and archived experimental results."
+keywords:
+  - GeoAI
+  - Deep Learning
+  - Photogrammetry
+  - Remote Sensing
+  - Building Footprint Extraction
+  - Historical Aerial Imagery
+  - Semantic Segmentation
+  - Temporal Generalization
+  - U-Net++
+  - PyTorch
