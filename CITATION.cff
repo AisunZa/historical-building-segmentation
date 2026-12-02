@@ -8,6 +8,7 @@ authors:
     given-names: "Aisun"
     affiliation: "University of Tehran"
 version: "1.0.0"
+doi: "10.5281/zenodo.24739718"
 repository-code: "https://github.com/AisunZa/historical-building-segmentation"
 abstract: "A boundary-aware deep learning framework for building footprint extraction from historical grayscale aerial imagery acquired in 1961, 1978 and 1990 in Casa Grande, Arizona. The research investigates cross-temporal model performance using nine multi-seed training runs, architecture comparisons and archived experimental results."
 keywords:
