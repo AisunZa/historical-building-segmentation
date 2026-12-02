@@ -4,6 +4,8 @@
 
 This research extends a master's thesis in photogrammetry at the University of Tehran. It investigates boundary-aware building segmentation in historical grayscale aerial imagery from Casa Grande, Arizona (1961, 1978 and 1990).
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24739718.svg)](https://doi.org/10.5281/zenodo.24739718)
+
 ## Research question
 
 How does a segmentation model trained on one historical image acquisition period perform on imagery acquired in another period?
