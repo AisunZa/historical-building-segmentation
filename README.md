@@ -1,10 +1,9 @@
 # Cross-temporal building footprint extraction from historical aerial imagery
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24739718.svg)](https://doi.org/10.5281/zenodo.24739718)
 
 **Research working draft — public release pending permissions and review.**
 
 This research extends a master's thesis in photogrammetry at the University of Tehran. It investigates boundary-aware building segmentation in historical grayscale aerial imagery from Casa Grande, Arizona (1961, 1978 and 1990).
-
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24739718.svg)](https://doi.org/10.5281/zenodo.24739718)
 
 ## Research question
 
