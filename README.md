@@ -70,9 +70,21 @@ This standard-library script checks 72 aggregate values against nine per-run CSV
 
 See [reproduction notes](docs/reproduction.md) and [geographic overlap screening](docs/spatial_overlap_method.md). Training and evaluation regions can share geographic coverage, including across years. Prior model development may have reused evaluation regions. This is a retrospective temporal-transfer study, not a geographically independent benchmark. Full training reproduction is not yet demonstrated. See the [environment diagnostics](docs/environment.md). The repository focuses on the archived cross-year region protocol; it does not claim to report every exploratory evaluation.
 
-## Research provenance and rights
 
-The study is related to the master's thesis on 2D and 3D monitoring of historical urban change. The archived experiments are a separate experimental extension; their metrics should not be confused with the thesis's original results. Raw imagery, reference vector datasets and model checkpoints are not included. 
+## Related Master's Thesis Research
+
+This project builds upon a separate MSc thesis in
+Photogrammetry Engineering at the University of Tehran.
+
+The original thesis investigates historical aerial
+photogrammetry, 2D and 3D urban change monitoring,
+building extraction, GIS and spatial statistical analysis.
+
+[Explore the original MSc thesis research portfolio](https://github.com/AisunZa/historical-urban-change-monitoring-msc-thesis)
+
+The implementations, experimental protocols and results
+of the two projects are distinct.
+
 
 ## License
 
